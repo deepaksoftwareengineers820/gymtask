@@ -1,0 +1,175 @@
+
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #ff4b2b, #ff416c);
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+}
+
+header:hover {
+    background: rgb(49, 233, 3);
+    transform: scale(1.15);
+    cursor: default;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Navigation menu */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: separate;
+}
+
+table th {
+    background: #42c46b;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s;
+    border-radius: 8px;
+}
+
+table th a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+}
+
+table th:hover {
+    background: #0b4abd;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+h1 {
+    text-align: center;
+    color: #1e1e2f;
+    margin-top: 40px;
+}
+
+pre {
+    background: #c50f0f;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    transition: background 0.3s;
+}
+
+pre:hover {
+    background: #0095e0;
+    cursor: default;
+}
+
+/* Ordered list styling */
+ol {
+    max-width: 800px;
+    margin: 20px auto;
+    padding-left: 20px;
+}
+
+ol li {
+    padding: 10px 0;
+    font-size: 1.1rem;
+    transition: transform 0.3s, color 0.3s;
+}
+
+ol li:hover {
+    transform: translateX(10px);
+    color: #080cdf;
+    cursor: pointer;
+}
+
+.image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.image-gallery img {
+    width: 220px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s, filter 0.3s;
+}
+
+.image-gallery img:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.4);
+    filter: brightness(1.2);
+    cursor: pointer;
+}
+
+.quotes {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #ffecd1;
+    padding: 20px 30px;
+    border-left: 5px solid #ff4b2b;
+    border-radius: 10px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.quotes:hover {
+    background: #ffe5b4;
+    transform: scale(1.02);
+}
+
+.quotes ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.quotes li {
+    margin: 10px 0;
+    font-style: italic;
+    font-size: 1rem;
+}
+
+footer {
+    background: #1e1e2f;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    transition: background 0.3s;
+}
+
+footer:hover {
+    background: #2e2e4f;
+    cursor: default;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .image-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table th {
+        padding: 10px;
+    }
+}

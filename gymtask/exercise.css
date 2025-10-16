@@ -1,0 +1,178 @@
+/* ========================
+   General Body Styling
+======================== */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #0d414b48; /* light gray background */
+    transition: 1.05px;
+    color: #d80b0b;
+}
+
+/* ========================
+   Header Styling
+======================== */
+header {
+    background: linear-gradient(90deg, #ff4b2b, #ff416c);
+    color: white;
+    text-align: center;
+    transform: scale(1.05);
+    padding: 30px 0;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+}
+
+/* Header Hover Effect */
+header:hover {
+    background: black;
+    transform: scale(1.3);
+}
+h1{
+    color: blue;
+    text-align: center;
+}
+
+/* ========================
+   Navigation Menu
+======================== */
+table {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+table th {
+    background: #ff4b2b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s;
+    border-radius: 8px;
+}
+
+table th a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+}
+
+table th:hover {
+    background: #0529f7;
+    transform: scale(1.05);
+    box-shadow:  1.8px 15px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+/* ========================
+   Main Content Styling
+======================== */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+main h1 {
+    text-align: center;
+    color: #040404;
+    margin-bottom: 20px;
+
+}
+main h1:hover{
+    background-color: blue;
+    
+}
+
+/* Intro text under heading */
+.intro-text {
+    text-align: center;
+    font-size: 1.2rem;
+    background: #e0e0e0;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    transition: background 0.3s;
+}
+
+.intro-text:hover {
+    background: #d1f0ff;
+}
+
+/* ========================
+   Video Gallery Styling
+======================== */
+.video-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Style individual videos */
+.video-gallery iframe {
+    width: 320px;
+    height: 180px;
+    border-radius: 10px;
+    border: 2px solid #ff4b2b;
+    transition: transform 0.3s, box-shadow 0.3s, filter 0.3s;
+}
+
+/* Hover effect on videos */
+.video-gallery iframe:hover {
+    background: red;
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    filter: brightness(1.2);
+    cursor: pointer;
+}
+pre{
+     background: linear-gradient(90deg, #ff4b2b, #ff416c);
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    transform: scale(1.05);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    padding: 10px;
+}
+pre:hover{
+    background: blue;
+    transform: scale(1.03);
+}
+
+footer {
+    background: #1e1e2f;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    border-radius: 80px;
+    transition: background 0.5s;
+}
+
+footer:hover {
+    background: #2e2e4f;
+    transform: scale(1.05);
+}
+
+/* ========================
+   Responsive Design
+======================== */
+@media (max-width: 768px) {
+    .video-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table th {
+        padding: 10px;
+    }
+
+    .video-gallery iframe {
+        width: 90%;
+        height: 200px;
+    }
+}
